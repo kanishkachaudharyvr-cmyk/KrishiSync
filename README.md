@@ -1,6 +1,6 @@
 # 🌾 KrishiSync
 
-**Live Platform:** [https://krishisync.lovable.app](https://krishisync.lovable.app)
+**Live Platform:** [https://krishisync.vercel.app](https://krishisync.vercel.app)
 
 KrishiSync is a next-generation, voice-enabled agricultural ERP and assistant platform designed to revolutionize the Indian farming supply chain. 
 
